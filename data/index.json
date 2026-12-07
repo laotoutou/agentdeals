@@ -7601,6 +7601,26 @@
       }
     },
     {
+      "vendor": "Cloudbrowser",
+      "category": "Browser Automation",
+      "description": "Persistent cloud Chrome desktops. Free is $0 with 1 browser-hour per UTC calendar month and 1 running browser at once; no payment required. Running browsers pause automatically at the allowance limit, without overage charges. Includes saved profiles, CDP access, Live View, and pause/resume/fork. Running browser time adds up; disconnecting a client does not itself stop runtime.",
+      "tier": "Free",
+      "url": "https://cloudbrowser.tv/pricing",
+      "tags": [
+        "browser",
+        "automation",
+        "chrome",
+        "ai-agent",
+        "free tier"
+      ],
+      "verifiedDate": "2026-12-07",
+      "source_check": {
+        "checked": "2026-12-07",
+        "outcome": "ok",
+        "detail": "Cloudbrowser pricing shows Free $0 per month, No payment required, 1 browser-hour per month, 1 running browser, Auto-pauses / No overage charges."
+      }
+    },
+    {
       "vendor": "Browserless",
       "category": "Browser Automation",
       "description": "Headless browser API — 1,000 units/mo (1 unit = up to 30 sec of browser time), 2 concurrent browsers, 2-minute max session with session reconnects, automatic captcha solving, BrowserQL editor. No card required. Supports Chrome, WebKit, Firefox",
